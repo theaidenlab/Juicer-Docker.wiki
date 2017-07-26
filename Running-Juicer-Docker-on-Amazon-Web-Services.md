@@ -69,6 +69,6 @@ You might need to mount the volume you created with the instance. Check with <co
 4. Change directory to the volume: <code>cd /data</code>
 
 # Running Juicer Docker
-Build a directory (e.g. /path/totestdir) with a sub-directory titled fastq. Transfer fastq files to your instance and put the fastqs in the fastq folder.<br>
+Build a directory (e.g. /data/testdir) with a sub-directory titled fastq. Transfer fastq files to your instance and put the fastqs in the fastq folder.<br>
 Type <code>sudo docker run aidenlab/juicer:latest</code> After downloading the image, the usage message should appear.<br>
-Run Juicer on the test set via <code>sudo docker run -v /path/to/testdir:/data aidenlab/juicer:latest -d /data</code>
+Run Juicer on the test set via <code>sudo docker run -v /data/testdir:/data aidenlab/juicer:latest -d /data</code>
