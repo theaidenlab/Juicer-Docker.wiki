@@ -61,6 +61,12 @@ After you connect to your instance, you can set up Docker on your instance based
 2. Install the most recent Docker Community Edition package: <code>sudo yum install -y docker</code><br>
 3. Start the Docker service: <code>sudo service docker start</code><br>
 
+# Mount Volume
+You might need to mount the volume you created with the instance. Check with <code>df -h</code>. If your volume is already mounted, cd to that directory; else, mount the directory with the following instructions:<br>
+1. Check the name of the volume with: <code>lsblk</code> (e.g. xvdf) <br>
+2. Create a directory where the volume will be mounted: <code>sudo mkdir /data</code><br>
+3. Mount the volume to the directory: <code>sudo mount /dev/xvdf /data</code>
+4. Change directory to the volume: <code>cd /data</code>
 
 # Running Juicer Docker
 Build a directory (e.g. /path/totestdir) with a sub-directory titled fastq. Transfer fastq files to your instance and put the fastqs in the fastq folder.<br>
