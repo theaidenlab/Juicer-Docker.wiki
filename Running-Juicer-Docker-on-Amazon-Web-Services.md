@@ -59,5 +59,5 @@ After you connect to your instance, you can set up Docker on your instance based
 
 # Running Juicer Docker
 Build a directory (e.g. testdir) with a sub-directory titled fastq. Transfer fastq files to your instance and put the fastqs in the fastq folder.<br>
-Type <code>docker run aidenlab/juicer:latest</code> After downloading the image, the usage message should appear.
+Type <code>docker run aidenlab/juicer:latest</code> After downloading the image, the usage message should appear.<br>
 Run Juicer on the test set via <code>docker run -v /path/to/testdir:/data aidenlab/juicer:latest -d /data</code>
