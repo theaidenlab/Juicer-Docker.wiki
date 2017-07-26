@@ -55,7 +55,7 @@ Download <a href="http://www.chiark.greenend.org.uk/~sgtatham/putty/download.htm
 Launch PuTTY. Expand the tabs under <strong>Connection>SSH>Auth</strong>. On the <strong>Auth</strong> page, there's an option to browse/load a private key file for authentication. Load the <strong>juicer_aws.ppk</strong> file here. Then go to the main session page. Use <strong>ubuntu@&lt;public_ip></strong> as the host name. Select <strong>Open</strong>.
 
 # Setting up Docker
-After you connect to your instance, you can set up Docker on your instance based on AWS documentation.  <a href="http://docs.aws.amazon.com/AmazonECS/latest/developerguide/docker-basics.html">
+After you connect to your instance, you can set up Docker on your instance based on <a href="http://docs.aws.amazon.com/AmazonECS/latest/developerguide/docker-basics.html">Amazon Web Services Documentation</a>. 
 
 # Running Juicer Docker
 Build a directory (e.g. testdir) with a sub-directory titled fastq. Transfer fastq files to your instance and put the fastqs in the fastq folder.<br>
