@@ -58,6 +58,6 @@ Launch PuTTY. Expand the tabs under <strong>Connection>SSH>Auth</strong>. On the
 After you connect to your instance, you can set up Docker on your instance based on AWS documentation.  <a href="http://docs.aws.amazon.com/AmazonECS/latest/developerguide/docker-basics.html">
 
 # Running Juicer Docker
-Build a directory (e.g. testdir) with a sub-directory titled fastq. Transfer fastq files to your instance and put the fastqs in the fastq folder.
-Type docker run aidenlab/juicer:latest. After downloading the image, the usage message should appear.
-Run Juicer on the test set via docker run -v /path/to/testdir:/data aidenlab/juicer:latest -d /data
+Build a directory (e.g. testdir) with a sub-directory titled fastq. Transfer fastq files to your instance and put the fastqs in the fastq folder.<br>
+Type <code>docker run aidenlab/juicer:latest</code> After downloading the image, the usage message should appear.
+Run Juicer on the test set via <code>docker run -v /path/to/testdir:/data aidenlab/juicer:latest -d /data</code>
