@@ -57,14 +57,12 @@ Launch PuTTY. Expand the tabs under <strong>Connection>SSH>Auth</strong>. On the
 # Setting up Docker
 Source: <a href="http://docs.aws.amazon.com/AmazonECS/latest/developerguide/docker-basics.html">Amazon Web Services Documentation - Docker Basics</a>. 
 After you connect to your instance, you can set up Docker on your instance based on the following instructions:<br>
-Update the installed packages and package cache on your instance.<br>
-<code>sudo yum update -y</code>
-Install the most recent Docker Community Edition package.<br>
-<code>sudo yum install -y docker</code>
-Start the Docker service.<br>
-<code>sudo service docker start</code>
+1. Update the installed packages and package cache on your instance: <code>sudo yum update -y</code><br>
+2. Install the most recent Docker Community Edition package: <code>sudo yum install -y docker</code><br>
+3. Start the Docker service: <code>sudo service docker start</code><br>
+
 
 # Running Juicer Docker
-Build a directory (e.g. testdir) with a sub-directory titled fastq. Transfer fastq files to your instance and put the fastqs in the fastq folder.<br>
+Build a directory (e.g. /path/totestdir) with a sub-directory titled fastq. Transfer fastq files to your instance and put the fastqs in the fastq folder.<br>
 Type <code>sudo docker run aidenlab/juicer:latest</code> After downloading the image, the usage message should appear.<br>
 Run Juicer on the test set via <code>sudo docker run -v /path/to/testdir:/data aidenlab/juicer:latest -d /data</code>
