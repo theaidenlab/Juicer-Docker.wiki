@@ -55,9 +55,16 @@ Download <a href="http://www.chiark.greenend.org.uk/~sgtatham/putty/download.htm
 Launch PuTTY. Expand the tabs under <strong>Connection>SSH>Auth</strong>. On the <strong>Auth</strong> page, there's an option to browse/load a private key file for authentication. Load the <strong>juicer_aws.ppk</strong> file here. Then go to the main session page. Use <strong>ubuntu@&lt;public_ip></strong> as the host name. Select <strong>Open</strong>.
 
 # Setting up Docker
-After you connect to your instance, you can set up Docker on your instance based on <a href="http://docs.aws.amazon.com/AmazonECS/latest/developerguide/docker-basics.html">Amazon Web Services Documentation</a>. 
+Source: <a href="http://docs.aws.amazon.com/AmazonECS/latest/developerguide/docker-basics.html">Amazon Web Services Documentation - Docker Basics</a>. 
+After you connect to your instance, you can set up Docker on your instance based on the following instructions:<br>
+Update the installed packages and package cache on your instance.<br>
+<code>sudo yum update -y</code>
+Install the most recent Docker Community Edition package.<br>
+<code>sudo yum install -y docker</code>
+Start the Docker service.<br>
+<code>sudo service docker start</code>
 
 # Running Juicer Docker
 Build a directory (e.g. testdir) with a sub-directory titled fastq. Transfer fastq files to your instance and put the fastqs in the fastq folder.<br>
-Type <code>docker run aidenlab/juicer:latest</code> After downloading the image, the usage message should appear.<br>
-Run Juicer on the test set via <code>docker run -v /path/to/testdir:/data aidenlab/juicer:latest -d /data</code>
+Type <code>sudo docker run aidenlab/juicer:latest</code> After downloading the image, the usage message should appear.<br>
+Run Juicer on the test set via <code>sudo docker run -v /path/to/testdir:/data aidenlab/juicer:latest -d /data</code>
