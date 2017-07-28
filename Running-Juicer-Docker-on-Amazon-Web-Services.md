@@ -26,7 +26,7 @@ Review the settings, then click <strong>Launch</strong>.<br><br>
 Now you'll need to create a new key (e.g. "juicer_aws"). Download the key pair, and it should save the file to your <strong>Downloads</strong> folder. If the file is saved as a <em>.pem.txt</em> file, you can remove the <em>.txt</em> extension to make it a <em>.pem</em> file.<br><br>
 <code>This file will act as a password of sorts, and should be saved in a secure location on your computer.</code><br><br>
 
-You should now click <strong>Launch Instances</strong> and see something like this:<br><br>
+You should now click <strong>Launch Instances</strong>.
 
 Click <strong>View Instances</strong> to see details regarding your new instance.<br><br>
 
